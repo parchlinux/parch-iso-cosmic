@@ -220,9 +220,8 @@ parch-printer
 parch-bluetooth
 parch-pacman-next
 parch-emoji-ios
-#parch-wallpapers
-parch-modern-backgrounds-cosmic
-parch-cosmic-config
+parch-modern-backgrounds
+cosmic-parch
 parch-plymouth
 pastor
 plymouth
