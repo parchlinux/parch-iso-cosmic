@@ -211,8 +211,7 @@ ttf-vazircode
 gparted
 
 #parchlinuxstuff
-calamares
-calamares-parch
+parch-installer
 os-prober
 paru
 parch-branding
